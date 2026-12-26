@@ -1,76 +1,95 @@
+<h1 align="center">Toofs — Aspiring SOC / Cybersecurity Analyst</h1>
 <p align="center">
-  <img
-    height="150"
-    src="https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3OW80cDN4MGc3NXB6Z2JhMGgzNzAyNjM2d2Q2bGFnZHYzam9ybTdtbyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/xCCqt6qDewWf6zriPX/giphy.gif"
-    alt="Cyber gif"
-  />
+  Blue Team focused · Hands-on with TryHackMe labs · Based in the Philippines 🇵🇭
 </p>
 
-<h1 align="center">Hi 👋, I'm Toofs</h1>
-<h3 align="center">Cybersecurity Learner | TryHackMe | Web & System Enthusiast</h3>
-
----
-
 <p align="center">
-  <a href="https://www.linkedin.com" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&color=0077B5&logoColor=white&style=for-the-badge" height="25"/>
-  </a>
-  <a href="https://www.youtube.com" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=YouTube&logo=youtube&color=FF0000&logoColor=white&style=for-the-badge" height="25"/>
-  </a>
-  <a href="https://twitter.com" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Twitter&logo=twitter&color=1DA1F2&logoColor=white&style=for-the-badge" height="25"/>
-  </a>
-</p>
-
----
-
-<!-- TRYHACKME BADGE -->
-<p align="center">
-  <a href="https://tryhackme.com/p/donthackme.com" target="_blank">
-    <img src="./assets/thm-badge-full.svg" alt="donthackme.com's TryHackMe badge" width="480">
-  </a>
-</p>
-
----
-
-<p align="left">
-  <img
-    src="https://komarev.com/ghpvc/?username=toof-cloud&label=Profile%20views&color=0e75b6&style=flat"
-    alt="Profile views"
-  />
+  <a href="https://www.linkedin.com/in/tyrone-gabriel-pascual-6aa560341/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 </p>
 
 ---
 
 ### 🛡️ About Me
 
-- 🔐 Actively learning **Cybersecurity & Ethical Hacking**
-- 🧠 Hands-on practice via **TryHackMe labs & rooms**
-- 💻 Interested in **Linux, Networking, Web Security, and Digital Forensics**
-- 📚 Always improving through CTFs, labs, and real-world scenarios
+I'm building a career in **defensive security**, with a focus on SOC analysis, threat detection and incident response.
+I practise daily on TryHackMe (**Top 1% · 342-day streak**) and document what I learn through write-ups and home-lab projects.
+
+- 🎯 **Target role:** SOC Analyst (Tier 1) / Junior Security Analyst
+- 🔭 **Currently learning:** SOC Level 1 path · SIEM (Splunk) · Log analysis
+- 📜 **Working toward:** CompTIA Security+ <!-- update as you progress -->
+- 💬 **Ask me about:** Linux, networking, web security basics
 
 ---
 
-### 🧰 Languages and Tools
+### 🏆 TryHackMe
 
-<p align="left">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" width="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" width="40"/>
-  <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" width="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" width="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" width="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" width="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" width="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" width="40"/>
-  <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" width="40"/>
+<p align="center">
+  <a href="https://tryhackme.com/p/donthackme.com" target="_blank">
+    <img src="./assets/thm-badge-full.svg" alt="donthackme.com's TryHackMe badge" width="480">
+  </a>
+</p>
+
+<!-- List ONLY paths you have actually completed -->
+**Completed paths:** Pre Security · Cyber Security 101 · SOC Level 1 <!-- edit to match your profile -->
+
+---
+
+### 🔬 Featured Projects
+
+| Project | What it shows | Tools |
+|---|---|---|
+| [🏠 Home SOC Lab](https://github.com/Toof-cloud/REPO) | Built a mini SOC: forwarded logs to a SIEM and wrote detection rules | Splunk / Wazuh, Sysmon, VirtualBox |
+| [📝 THM Write-ups](https://github.com/Toof-cloud/REPO) | Step-by-step walkthroughs of rooms I've solved | Nmap, Burp Suite, Wireshark |
+| [🐍 Log Analyzer Script](https://github.com/Toof-cloud/REPO) | Python script that flags suspicious login attempts in auth logs | Python, Regex |
+
+<!-- Replace with your real repos. Even 2–3 small, well-documented projects beat a long list. -->
+
+---
+
+### 🧰 Skills & Tools
+
+**Security**
+<p>
+  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Nmap-4682B4?style=flat-square&logo=nmap&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Burp%20Suite-FF6633?style=flat-square&logo=burpsuite&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Splunk-000000?style=flat-square&logo=splunk&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Kali%20Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Metasploit-2596CD?style=flat-square&logo=metasploit&logoColor=white"/>
+</p>
+
+**Systems & Languages**
+<p>
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
+</p>
+
+**Web (background)**
+<p>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"/>
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
+  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
 </p>
 
 ---
 
+### 📈 GitHub Activity
 
 <p align="center">
-  <i>"Learn. Break. Fix. Repeat."</i>
+  <img src="https://github-readme-stats.vercel.app/api?username=Toof-cloud&show_icons=true&theme=tokyonight&hide_border=true" height="160"/>
+  <img src="https://streak-stats.demolab.com?user=Toof-cloud&theme=tokyonight&hide_border=true" height="160"/>
+</p>
+
+---
+
+<p align="center">
+  <i>"Learn. Break. Fix. Repeat."</i><br>
+  <img src="https://komarev.com/ghpvc/?username=toof-cloud&label=Profile%20views&color=0e75b6&style=flat"/>
 </p>

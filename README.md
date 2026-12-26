@@ -31,6 +31,7 @@
     <img src="./assets/thm-badge.svg" alt="donthackme.com's TryHackMe badge" width="480">
   </a>
 </p>
+
 ---
 
 <p align="left">

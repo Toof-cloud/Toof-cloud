@@ -80,15 +80,6 @@ I practise daily on TryHackMe (**Top 1% · 342-day streak**) and document what I
 
 ---
 
-### 📈 GitHub Activity
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Toof-cloud&show_icons=true&theme=tokyonight&hide_border=true" height="160"/>
-  <img src="https://streak-stats.demolab.com?user=Toof-cloud&theme=tokyonight&hide_border=true" height="160"/>
-</p>
-
----
-
 <p align="center">
   <i>"Learn. Break. Fix. Repeat."</i><br>
   <img src="https://komarev.com/ghpvc/?username=toof-cloud&label=Profile%20views&color=0e75b6&style=flat"/>

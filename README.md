@@ -28,7 +28,7 @@
 <!-- TRYHACKME BADGE -->
 <p align="center">
   <a href="https://tryhackme.com/p/donthackme.com" target="_blank">
-    <img src="./assets/thm-badge.svg" alt="donthackme.com's TryHackMe badge" width="480">
+    <img src="./assets/thm-badge-full.svg" alt="donthackme.com's TryHackMe badge" width="480">
   </a>
 </p>
 
